@@ -44,8 +44,8 @@ minimumReleaseAgeExclude:
   - '@pierre/*'
   - '@cloudflare/workers-types@5.20261117.1'
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
-  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
+  vite-plus: 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
 nodeLinker: hoisted
 onlyBuiltDependencies:
   - '@nkzw/mdx-editor'
