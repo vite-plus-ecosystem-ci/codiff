@@ -43,9 +43,8 @@ minimumReleaseAgeExclude:
   - '@pierre/*'
   - '@cloudflare/workers-types@5.20261117.1'
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
-  vite-plus: 1.11.0
-  vitest: 5.1.2
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
+  vite-plus: 0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
 nodeLinker: hoisted
 onlyBuiltDependencies:
   - '@swc/core'
@@ -62,3 +61,8 @@ packageExtensions:
 patchedDependencies:
   '@pierre/diffs@1.7.3': patches/@pierre__diffs@1.7.3.patch
   native-keymap@3.5.0: patches/native-keymap@3.5.0.patch
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
